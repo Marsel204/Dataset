@@ -1,0 +1,50 @@
+{
+  "Final_pt_640": {
+    "val_full": {
+      "mAP50": 0.8701,
+      "mAP50_95": 0.7045,
+      "precision": 0.8276,
+      "recall": 0.7865,
+      "ap50_motorcycle": 0.83,
+      "ap50_car": 0.8994,
+      "ap50_bus": 0.8857,
+      "ap50_truck": 0.8653,
+      "infer_ms": 13.92
+    },
+    "val_atsc": {
+      "mAP50": 0.6879,
+      "mAP50_95": 0.5289,
+      "precision": 0.6181,
+      "recall": 0.7483,
+      "ap50_motorcycle": 0.682,
+      "ap50_car": 0.8227,
+      "ap50_bus": 0.5347,
+      "ap50_truck": 0.7124,
+      "infer_ms": 8.68
+    }
+  },
+  "Final_pt_800": {
+    "val_full": {
+      "mAP50": 0.8701,
+      "mAP50_95": 0.6971,
+      "precision": 0.8364,
+      "recall": 0.7707,
+      "ap50_motorcycle": 0.8586,
+      "ap50_car": 0.926,
+      "ap50_bus": 0.8513,
+      "ap50_truck": 0.8443,
+      "infer_ms": 15.62
+    },
+    "val_atsc": {
+      "mAP50": 0.737,
+      "mAP50_95": 0.5852,
+      "precision": 0.6735,
+      "recall": 0.7356,
+      "ap50_motorcycle": 0.7657,
+      "ap50_car": 0.8805,
+      "ap50_bus": 0.5681,
+      "ap50_truck": 0.7337,
+      "infer_ms": 10.86
+    }
+  }
+}

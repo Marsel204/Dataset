@@ -1,0 +1,79 @@
+{
+  "v2_root": "/home/marsel/Work/VisionLabDatasets/demo_ds_curated_v2",
+  "total_images": 3789,
+  "train": {
+    "images": 3418,
+    "empty": 126,
+    "images_per_class": {
+      "bus": 1081,
+      "motorcycle": 2185,
+      "car": 2769,
+      "truck": 1428
+    },
+    "boxes_per_class": {
+      "bus": 1793,
+      "car": 24400,
+      "motorcycle": 17126,
+      "truck": 4025
+    },
+    "total_boxes": 47344
+  },
+  "val_full": {
+    "images": 371,
+    "empty": 14,
+    "images_per_class": {
+      "bus": 130,
+      "motorcycle": 239,
+      "car": 282,
+      "truck": 160
+    },
+    "boxes_per_class": {
+      "bus": 198,
+      "car": 2729,
+      "motorcycle": 1885,
+      "truck": 353
+    },
+    "total_boxes": 5165
+  },
+  "val_atsc_unseen": {
+    "images": 95,
+    "empty": 0,
+    "images_per_class": {
+      "car": 95,
+      "bus": 13,
+      "truck": 52,
+      "motorcycle": 80
+    },
+    "boxes_per_class": {
+      "bus": 16,
+      "car": 1412,
+      "truck": 102,
+      "motorcycle": 788
+    },
+    "total_boxes": 2318
+  },
+  "hygiene": {
+    "train_val_base_overlap": 0,
+    "duplicate_boxes_removed": 0,
+    "giant_group_boxes_rejected": 0,
+    "visdrone_unique_clips": 181
+  },
+  "breakdown": {
+    "added_v1_val": 371,
+    "added_v1_train": 1588,
+    "skip_t1_dense": 375,
+    "added_t1_6-digit": 347,
+    "added_t1_other": 17,
+    "added_t1_camera_DSC_IMG": 225,
+    "added_t1_class-prefixed": 51,
+    "added_t1_cam_XX": 405,
+    "added_t2_repaired_other": 32,
+    "skip_t2_count": 49,
+    "added_t2_repaired_6-digit": 54,
+    "added_t2_repaired_camera_DSC_IMG": 82,
+    "added_t2_repaired_class-prefixed": 33,
+    "added_t2_repaired_cam_XX": 21,
+    "added_extra_clean_empty": 65,
+    "added_visdrone_pristine": 498
+  }
+}
