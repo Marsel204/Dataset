@@ -43,6 +43,22 @@ gh release download models-v1-jetson --repo Marsel204/Dataset
 
 ---
 
+## v3 Dataset Expansion — `10,490` Curated Images (`+6,701` New CCTV & Video Frames)
+Collected without Google/Bing image scraping via `scripts/` with automated blur/fog/dark-frame filtering, perceptual `dHash` + MD5 deduplication, and strict `val_atsc` camera exclusion (`metadata/v3_collection_report.json`):
+- **Curated total:** **10,490 images** (`3,789` v2 curated + `6,701` new v3 frames; `15,597` total files in `images/`)
+- **Source breakdown (`+6,701`):**
+  - `bmd45_cctv` (`iisc-aim/BMD-45`, CC-BY-4.0 Safe City elevated CCTV): **4,746** images with mapped 4-class COCO labels in `metadata/v3_bmd45_annotations.json` (`33,970` boxes: `16,559` motorcycle, `8,617` car, `5,457` truck, `3,337` bus; zero three-wheelers)
+  - `us_iowa_dot` (Iowa DOT live HD highway/interchange CCTV): **696**
+  - `us_caltrans_hls` (Caltrans D10/D11/D12 live `.m3u8` highway streams): **476**
+  - `wikimedia_traffic_video` (Wikimedia Commons open-license traffic/intersection/bus videos): **268**
+  - `id_jasamarga_tol` (Jasa Marga / Bina Marga live Indonesian toll `.m3u8` streams): **253**
+  - `id_surakarta_atcs` (Dishub Surakarta live `.flv` intersection CCTV): **153**
+  - `id_salatiga_atcs` (Dishub Salatiga live `.m3u8` intersection CCTV): **56**
+  - `id_bandung_atcs` (Dishub Bandung live `.m3u8` intersection CCTV): **53**
+- **Hygiene verified (`scripts/build_v3_manifest.py`):** `0` corrupt/missing files, `0` v2 MD5 collisions, `0` self-duplicates, `0` `val_atsc` camera leakage.
+
+---
+
 ## Guide for Collecting New Datasets (Priority Gaps & Deduplication)
 When collecting additional datasets in a new thread:
 1. **Deduplicate against `metadata/md5_manifest.txt` and `metadata/val_atsc_filenames.txt`** so zero new frames duplicate existing train images or leak into the 95 unseen ATSC CCTV validation cameras.
