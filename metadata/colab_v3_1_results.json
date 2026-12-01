@@ -1,0 +1,79 @@
+{
+  "models": {
+    "yolo11s_800_v3_1": {
+      "weights_init": "/content/init_yolo11s_v3_2of3.pt",
+      "imgsz": 800,
+      "batch": 16,
+      "epochs_target": 40,
+      "size_mb": 18.32,
+      "onnx_size_mb": 36.27,
+      "train_min": 119.97,
+      "val_full": {
+        "mAP50": 0.816,
+        "mAP50_95": 0.6459,
+        "precision": 0.8059,
+        "recall": 0.7564,
+        "ap50_motorcycle": 0.7917,
+        "ap50_car": 0.8932,
+        "ap50_bus": 0.8217,
+        "ap50_truck": 0.7574,
+        "infer_ms": 6.61
+      },
+      "val_atsc": {
+        "mAP50": 0.7144,
+        "mAP50_95": 0.5447,
+        "precision": 0.7462,
+        "recall": 0.6322,
+        "ap50_motorcycle": 0.6975,
+        "ap50_car": 0.8497,
+        "ap50_bus": 0.6456,
+        "ap50_truck": 0.6649,
+        "infer_ms": 5.05
+      },
+      "best_pt": "runs/yolo11s_800_v3_1/weights/best.pt",
+      "onnx": "exports/yolo11s_800_v3_1.onnx"
+    },
+    "yolo11m_800_v3_1": {
+      "weights_init": "/content/init_yolo11m_v3_2of3.pt",
+      "imgsz": 800,
+      "batch": 8,
+      "epochs_target": 40,
+      "size_mb": 38.67,
+      "onnx_size_mb": 76.8,
+      "train_min": 234.16,
+      "val_full": {
+        "mAP50": 0.8285,
+        "mAP50_95": 0.6623,
+        "precision": 0.8133,
+        "recall": 0.7731,
+        "ap50_motorcycle": 0.8023,
+        "ap50_car": 0.8995,
+        "ap50_bus": 0.8405,
+        "ap50_truck": 0.7717,
+        "infer_ms": 16.37
+      },
+      "val_atsc": {
+        "mAP50": 0.7557,
+        "mAP50_95": 0.5875,
+        "precision": 0.7364,
+        "recall": 0.726,
+        "ap50_motorcycle": 0.7225,
+        "ap50_car": 0.862,
+        "ap50_bus": 0.7212,
+        "ap50_truck": 0.7169,
+        "infer_ms": 12.21
+      },
+      "best_pt": "runs/yolo11m_800_v3_1/weights/best.pt",
+      "onnx": "exports/yolo11m_800_v3_1.onnx"
+    }
+  },
+  "gpu_name": "NVIDIA L4",
+  "vram_gb": 22.03,
+  "ram_gb": 53.0,
+  "cache_mode": "disk",
+  "epochs_target": 40,
+  "batch_sizes": {
+    "s800": 16,
+    "m800": 8
+  }
+}

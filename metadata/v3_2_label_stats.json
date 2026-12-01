@@ -1,0 +1,56 @@
+{
+  "val_atsc_teacher_diag": {
+    "motorcycle": {
+      "P": 0.7626,
+      "R": 0.6726,
+      "gt": 788
+    },
+    "car": {
+      "P": 0.892,
+      "R": 0.7953,
+      "gt": 1412
+    },
+    "bus": {
+      "P": 0.5,
+      "R": 0.625,
+      "gt": 16
+    },
+    "truck": {
+      "P": 0.7386,
+      "R": 0.6373,
+      "gt": 102
+    }
+  },
+  "id_cctv_pos": 940,
+  "id_cctv_empty": 112,
+  "id_cctv_skipped": 69,
+  "wm_pos": 267,
+  "wm_empty": 21,
+  "wm_skipped": 14,
+  "majority_2plus": 8040,
+  "tie_recovered": 36,
+  "cross_nms_removed": 4,
+  "split_removed": 2,
+  "id_wm_classes": {
+    "motorcycle": 1210,
+    "car": 6121,
+    "bus": 175,
+    "truck": 564
+  },
+  "oversample_copies": {
+    "v2_curated_bus": 2078,
+    "v2_curated_other": 2010,
+    "v2_id_other": 414,
+    "v2_id_truck": 360,
+    "v2_id_bus": 168,
+    "v3_bmd45_gt_clean": 4746,
+    "v3_us_dot_clean": 1095,
+    "v32_id_other": 1378,
+    "v32_id_bus": 172,
+    "v32_id_truck": 960,
+    "v32_wm_other": 183,
+    "v32_wm_bus": 315
+  },
+  "unique_train_images": 10599,
+  "effective_samples_per_epoch": 13879
+}

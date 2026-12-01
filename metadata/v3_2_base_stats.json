@@ -1,0 +1,37 @@
+{
+  "v2_train": 3418,
+  "bmd45_imgs": 4746,
+  "bmd45_gt_boxes": 33970,
+  "bmd45_backfill_3of3_boxes": 2224,
+  "bmd45_backfill_by_class": {
+    "car": 1801,
+    "bus": 31,
+    "motorcycle": 227,
+    "truck": 165
+  },
+  "us_dot_imgs": 1036,
+  "us_dot_empty_bg": 59,
+  "us_dot_skipped": 77,
+  "us_dot_boxes": 12854,
+  "us_dot_tie_recovered": 98,
+  "us_dot_cross_nms_removed": 71,
+  "us_dot_split_removed": 5,
+  "id_cctv_total": 1121,
+  "wikimedia_total": 302,
+  "new_images_to_upload": 640,
+  "base_classes": {
+    "bus": 5172,
+    "car": 47141,
+    "motorcycle": 33980,
+    "truck": 10099
+  },
+  "base_oversample_copies": {
+    "v2_curated_bus": 2078,
+    "v2_curated_other": 2010,
+    "v2_id_other": 414,
+    "v2_id_truck": 360,
+    "v2_id_bus": 168,
+    "v3_bmd45_gt_clean": 4746,
+    "v3_us_dot_clean": 1095
+  }
+}
