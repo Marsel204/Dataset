@@ -216,15 +216,16 @@ class DatasetRegistry:
         self._load_existing()
 
     def _load_existing(self) -> None:
-        manifest_path = self.metadata_dir / "md5_manifest.txt"
-        if manifest_path.exists():
-            with open(manifest_path, "r", encoding="utf-8") as f:
-                for line in f:
-                    parts = line.strip().split()
-                    if parts:
-                        self.seen_md5s.add(parts[0])
-                    if len(parts) >= 3:
-                        self.seen_filenames.add(parts[-1])
+        for mf_name in ("md5_manifest.txt", "v3_md5_manifest.txt"):
+            manifest_path = self.metadata_dir / mf_name
+            if manifest_path.exists():
+                with open(manifest_path, "r", encoding="utf-8") as f:
+                    for line in f:
+                        parts = line.strip().split()
+                        if parts:
+                            self.seen_md5s.add(parts[0])
+                        if len(parts) >= 3:
+                            self.seen_filenames.add(parts[-1])
 
         for txt in ("train_filenames.txt", "val_filenames.txt", "val_atsc_filenames.txt"):
             p = self.metadata_dir / txt

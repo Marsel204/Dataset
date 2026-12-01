@@ -160,6 +160,37 @@ def discover_jasamarga() -> list[CameraStream]:
     return cams
 
 
+def discover_yogyakarta() -> list[CameraStream]:
+    cams: list[CameraStream] = []
+    headers = {**UA, "X-Requested-With": "XMLHttpRequest"}
+    try:
+        r = requests.get("https://cctv.jogjakota.go.id/home/getdata", timeout=15, headers=headers)
+        r.raise_for_status()
+        rows = r.json()
+        for row in rows:
+            cat = str(row.get("cctv_category") or "")
+            if cat not in ("1", "33", "34"):
+                continue
+            url = (row.get("cctv_link") or "").strip()
+            name = (row.get("cctv_title") or row.get("cctv_id") or "jogja").strip()
+            if not url or is_non_road_camera(name) or is_blocked_val_camera(name, "Yogyakarta"):
+                continue
+            cid = str(row.get("cctv_id") or sanitize_slug(name))
+            cams.append(
+                CameraStream(
+                    "id_yogyakarta_atcs",
+                    "Yogyakarta",
+                    f"yk_{cid}",
+                    name,
+                    url,
+                    headers="Referer: https://cctv.jogjakota.go.id/\r\n",
+                )
+            )
+    except Exception as exc:
+        print(f"[yogyakarta] discovery error: {exc}")
+    return cams
+
+
 def collect_camera_once(
     cam: CameraStream,
     registry: DatasetRegistry,
@@ -219,7 +250,13 @@ def main() -> None:
     tmp_dir = Path("/tmp/collect_id_tmp")
     tmp_dir.mkdir(parents=True, exist_ok=True)
 
-    cams = discover_surakarta() + discover_bandung() + discover_salatiga() + discover_jasamarga()
+    cams = (
+        discover_surakarta()
+        + discover_bandung()
+        + discover_salatiga()
+        + discover_yogyakarta()
+        + discover_jasamarga()
+    )
     print(f"Discovered {len(cams)} Indonesian CCTV streams.")
 
     total_saved = 0

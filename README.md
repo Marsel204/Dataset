@@ -43,19 +43,21 @@ gh release download models-v1-jetson --repo Marsel204/Dataset
 
 ---
 
-## v3 Dataset Expansion — `10,490` Curated Images (`+6,701` New CCTV & Video Frames)
-Collected without Google/Bing image scraping via `scripts/` with automated blur/fog/dark-frame filtering, perceptual `dHash` + MD5 deduplication, and strict `val_atsc` camera exclusion (`metadata/v3_collection_report.json`):
-- **Curated total:** **10,490 images** (`3,789` v2 curated + `6,701` new v3 frames; `15,597` total files in `images/`)
-- **Source breakdown (`+6,701`):**
+## v3 & v3.2 Dataset Expansion — `11,130` Curated Images (`+7,341` Collected CCTV & Video Frames)
+Collected without Google/Bing image scraping via `scripts/` with automated blur/fog/dark-frame filtering, perceptual `dHash` + MD5 deduplication, and strict `val_atsc` / `val_filenames` camera exclusion (`metadata/v3_collection_report.json`):
+- **Curated total:** **11,130 images** (`3,789` v2 curated + `7,341` v3/v3.2 collected frames; `16,237` total files in `images/`)
+- **Source breakdown (`+7,341`):**
   - `bmd45_cctv` (`iisc-aim/BMD-45`, CC-BY-4.0 Safe City elevated CCTV): **4,746** images with mapped 4-class COCO labels in `metadata/v3_bmd45_annotations.json` (`33,970` boxes: `16,559` motorcycle, `8,617` car, `5,457` truck, `3,337` bus; zero three-wheelers)
   - `us_iowa_dot` (Iowa DOT live HD highway/interchange CCTV): **696**
+  - `id_jasamarga_tol` (Jasa Marga / Bina Marga live Indonesian toll `.m3u8` streams): **617**
   - `us_caltrans_hls` (Caltrans D10/D11/D12 live `.m3u8` highway streams): **476**
-  - `wikimedia_traffic_video` (Wikimedia Commons open-license traffic/intersection/bus videos): **268**
-  - `id_jasamarga_tol` (Jasa Marga / Bina Marga live Indonesian toll `.m3u8` streams): **253**
-  - `id_surakarta_atcs` (Dishub Surakarta live `.flv` intersection CCTV): **153**
-  - `id_salatiga_atcs` (Dishub Salatiga live `.m3u8` intersection CCTV): **56**
-  - `id_bandung_atcs` (Dishub Bandung live `.m3u8` intersection CCTV): **53**
+  - `wikimedia_traffic_video` (Wikimedia Commons open-license traffic/intersection/bus videos): **302**
+  - `id_salatiga_atcs` (Dishub Salatiga live `.m3u8` intersection CCTV): **165**
+  - `id_surakarta_atcs` (Dishub Surakarta live `.flv` intersection CCTV): **160**
+  - `id_bandung_atcs` (Dishub Bandung live `.m3u8` intersection CCTV): **150**
+  - `id_yogyakarta_atcs` (Dishub Yogyakarta live `.m3u8` intersection CCTV): **29**
 - **Hygiene verified (`scripts/build_v3_manifest.py`):** `0` corrupt/missing files, `0` v2 MD5 collisions, `0` self-duplicates, `0` `val_atsc` camera leakage.
+- **Label Cleaning, Inference Sweep & `v3.1`/`v3.2` Benchmark Report:** See [metadata/v3_2_report.md](metadata/v3_2_report.md).
 
 ---
 

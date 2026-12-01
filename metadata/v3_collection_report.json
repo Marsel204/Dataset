@@ -1,9 +1,9 @@
 {
   "v2_curated_images": 3789,
-  "v3_new_collected_images": 6701,
-  "v3_curated_total_images": 10490,
-  "repo_images_dir_total": 15597,
-  "new_images_size_mb": 1108.41,
+  "v3_new_collected_images": 7341,
+  "v3_curated_total_images": 11130,
+  "repo_images_dir_total": 16237,
+  "new_images_size_mb": 1144.58,
   "hygiene": {
     "corrupt_or_missing": 0,
     "v2_md5_overlap": 0,
@@ -14,32 +14,34 @@
   "breakdown_by_source": {
     "bmd45_cctv": 4746,
     "us_iowa_dot": 696,
+    "id_jasamarga_tol": 617,
     "us_caltrans_hls": 476,
-    "wikimedia_traffic_video": 268,
-    "id_jasamarga_tol": 253,
-    "id_surakarta_atcs": 153,
-    "id_salatiga_atcs": 56,
-    "id_bandung_atcs": 53
+    "wikimedia_traffic_video": 302,
+    "id_salatiga_atcs": 165,
+    "id_surakarta_atcs": 160,
+    "id_bandung_atcs": 150,
+    "id_yogyakarta_atcs": 29
   },
   "breakdown_by_lighting": {
-    "day_or_lit": 6594,
-    "night_or_dark": 107
+    "day_or_lit": 7196,
+    "night_or_dark": 145
   },
   "top_regions": {
     "Bengaluru-SafeCity-CCTV": 4746,
     "Iowa-DOT": 696,
-    "Wikimedia-Open": 268,
+    "jorr-s": 457,
+    "Wikimedia-Open": 302,
     "California-D12": 200,
-    "jorr-s": 179,
+    "Salatiga": 165,
+    "Surakarta": 160,
     "California-D10": 157,
-    "Surakarta": 153,
+    "Bandung": 150,
     "California-D11": 119,
-    "Salatiga": 56,
-    "Bandung": 53,
-    "akses-tanjung-priok": 53,
-    "jorr-w1": 8,
-    "bekasi-cawang-kampung-melayu": 7,
-    "6-tol-dalam-kota-kelapa-gading-pulo-gebang": 6
+    "akses-tanjung-priok": 115,
+    "Yogyakarta": 29,
+    "jorr-w1": 24,
+    "bekasi-cawang-kampung-melayu": 12,
+    "6-tol-dalam-kota-kelapa-gading-pulo-gebang": 9
   },
   "bmd45_mapped_annotations": {
     "images": 4746,

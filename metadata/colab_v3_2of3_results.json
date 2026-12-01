@@ -1,0 +1,79 @@
+{
+  "models": {
+    "yolo11s_800_v3_2of3": {
+      "weights_init": "yolo11s.pt",
+      "imgsz": 800,
+      "batch": 8,
+      "epochs_target": 50,
+      "size_mb": 18.32,
+      "onnx_size_mb": 36.27,
+      "train_min": 174.64,
+      "val_full": {
+        "mAP50": 0.8207,
+        "mAP50_95": 0.6504,
+        "precision": 0.8174,
+        "recall": 0.7465,
+        "ap50_motorcycle": 0.8011,
+        "ap50_car": 0.8984,
+        "ap50_bus": 0.8233,
+        "ap50_truck": 0.76,
+        "infer_ms": 14.44
+      },
+      "val_atsc": {
+        "mAP50": 0.7264,
+        "mAP50_95": 0.5613,
+        "precision": 0.6699,
+        "recall": 0.7007,
+        "ap50_motorcycle": 0.7237,
+        "ap50_car": 0.8604,
+        "ap50_bus": 0.6402,
+        "ap50_truck": 0.6812,
+        "infer_ms": 11.36
+      },
+      "best_pt": "runs/yolo11s_800_v3_2of3/weights/best.pt",
+      "onnx": "exports/yolo11s_800_v3_2of3.onnx"
+    },
+    "yolo11m_800_v3_2of3": {
+      "weights_init": "yolo11m.pt",
+      "imgsz": 800,
+      "batch": 4,
+      "epochs_target": 50,
+      "size_mb": 38.67,
+      "onnx_size_mb": 76.8,
+      "train_min": 390.51,
+      "val_full": {
+        "mAP50": 0.8349,
+        "mAP50_95": 0.6657,
+        "precision": 0.8196,
+        "recall": 0.7472,
+        "ap50_motorcycle": 0.8136,
+        "ap50_car": 0.9083,
+        "ap50_bus": 0.8421,
+        "ap50_truck": 0.7758,
+        "infer_ms": 40.79
+      },
+      "val_atsc": {
+        "mAP50": 0.7409,
+        "mAP50_95": 0.5889,
+        "precision": 0.6764,
+        "recall": 0.7097,
+        "ap50_motorcycle": 0.7368,
+        "ap50_car": 0.8773,
+        "ap50_bus": 0.6364,
+        "ap50_truck": 0.7129,
+        "infer_ms": 33.73
+      },
+      "best_pt": "runs/yolo11m_800_v3_2of3/weights/best.pt",
+      "onnx": "exports/yolo11m_800_v3_2of3.onnx"
+    }
+  },
+  "gpu_name": "Tesla T4",
+  "vram_gb": 14.56,
+  "ram_gb": 51.0,
+  "cache_mode": "disk",
+  "epochs_target": 50,
+  "batch_sizes": {
+    "s800": 8,
+    "m800": 4
+  }
+}

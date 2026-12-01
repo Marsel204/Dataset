@@ -23,11 +23,23 @@ SEARCH_QUERIES = [
     'filetype:video "bus" traffic street',
     'filetype:video "hanoi" OR "bangkok" OR "lagos" OR "chiang mai" traffic',
     'filetype:video "Tjumeno" OR "Caton Farm Road" OR "Saint Petersburg" intersection',
+    'filetype:video "Yogyakarta" OR "Malioboro" OR "TransJakarta" traffic',
+    'filetype:video "bus" intersection traffic',
+    'filetype:video "truck" OR "lorry" highway traffic',
 ]
 
 SKIP_TITLE_TOKENS = (
     "weeknummer",
     "nieuws",
+    "open beelden",
+    "batavia",
+    "djawa",
+    "inside transjakarta",
+    "kin wikipedia",
+    "190",
+    "191",
+    "192",
+    "193",
     "194",
     "195",
     "196",
